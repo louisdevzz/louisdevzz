@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<title id="title">LOUISDEVZZ / THE FORGE</title><desc id="desc">Software engineering, systems architecture, artificial intelligence.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#18358d" stroke-width=".7"/></pattern>
+<pattern id="grain" width="19" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="7" r=".6" fill="#dfc9a2" opacity=".24"/><circle cx="11" cy="3" r=".4" fill="#e4d9c2" opacity=".22"/><path d="M7 13h3M15 10h1" stroke="#e4d9c2" stroke-width=".4" opacity=".25"/></pattern>
+<linearGradient id="fade"><stop stop-color="#080908"/><stop offset=".65" stop-color="#080908" stop-opacity=".12"/><stop offset="1" stop-color="#080908" stop-opacity=".05"/></linearGradient>
+</defs>
+<rect width="900" height="330" fill="#080908"/>
+<rect x="12" y="12" width="876" height="306" fill="url(#grid)" opacity=".65" stroke="#817463"/>
+<rect width="900" height="330" fill="url(#fade)"/>
+<g fill="none" stroke="#254bff" opacity=".65"><circle cx="788" cy="100" r="71"/><circle cx="788" cy="100" r="52"/><circle cx="788" cy="100" r="19"/><path d="M690 100h196M788 14v174M727 39l122 122M727 161L849 39"/></g>
+<circle cx="788" cy="100" r="35" fill="#d82d1f" opacity=".85"/>
+<path d="M778 85h20v30h-20zM773 75h30v14h-30z" fill="#e7d8b9" transform="rotate(-28 788 100)" opacity=".9"/>
+<path d="M12 12h20M12 12v20M888 12h-20M888 12v20M12 318h20M12 318v-20M888 318h-20M888 318v-20" stroke="#ded3bc" stroke-width="2" fill="none"/>
+<g font-family="monospace" font-size="12" letter-spacing="2" fill="#e0d4ba"><text x="33" y="39">THE FORGE / HEPHAESTUS</text><text x="868" y="39" text-anchor="end">FIG. 01</text></g>
+<text x="29" y="112" font-family="Arial Black, DejaVu Sans, Arial, sans-serif" font-size="69" font-weight="900" letter-spacing="-3" fill="#ffce28">LOUISDEVZZ</text>
+<path d="M32 127H868" stroke="#f6c325" stroke-width="1.6"/>
+<text x="33" y="171" font-family="DejaVu Sans, Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="-.6" fill="#e7dcc3">FORGE THE FUTURE.</text>
+<text x="34" y="197" font-family="monospace" font-size="13" letter-spacing=".7" fill="#c2bcb0">DESIGN WITH INTENT. BUILD FOR RELIABILITY.</text>
+<g fill="#274dff"><path d="M30 205h60v3H30zM38 211h35v3H38zM823 153h45v4h-45zM804 159h33v3h-33z"/></g><path d="M29 208h27v3H29zM839 164h29v3h-29z" fill="#ffce28"/>
+<g transform="translate(33 225)">
+<path d="M8 15H55C78 15 74 15 110 15H826" fill="none" stroke="#1747ff" stroke-width="5" opacity=".4"/>
+<path d="M8 15H826" fill="none" stroke="#7394ff" stroke-width="1.5"/>
+<g fill="#ffce28"><rect x="0" y="9" width="12" height="12"/><rect x="40" y="0" width="240" height="30"/><rect x="298" y="0" width="258" height="30"/><rect x="574" y="0" width="252" height="30"/></g>
+<g font-family="monospace" font-size="13" font-weight="bold" fill="#080908"><text x="54" y="20">01 / SOFTWARE</text><text x="312" y="20">02 / SYSTEMS</text><text x="588" y="20">03 / INTELLIGENCE</text></g></g>
+<g fill="#c2bcb0" font-family="monospace" font-size="11" letter-spacing="1"><text x="34" y="282">ENGINEERING / OPEN SOURCE / VIETNAM</text><text x="867" y="282" text-anchor="end">BUILD. TEST. ITERATE.</text></g>
+<rect width="900" height="330" fill="url(#grain)"/>
+</svg>

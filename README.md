@@ -1,33 +1,32 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="LOUISDEVZZ — Forge the Future. Software, Systems, Intelligence." width="100%">
+  <img src="https://github.com/louisdevzz.png?size=512" width="26%" alt="Louis — profile portrait" />
+  <img src="./assets/forge.svg" width="70%" alt="LOUISDEVZZ — Forge the Future" />
 </p>
 
-# Louis / @louisdevzz
+# Software. Systems. Intelligence.
 
-**Software Engineer · Full-stack development · AI & open source**
+I'm Louis, a software engineer based in Vietnam. I build full-stack applications, design systems, and explore intelligent infrastructure. I care about clean architecture, developer experience, reliability, and open-source software.
 
-Based in Vietnam. I build software, experiment with intelligent systems, and explore the architecture that connects them. My interests span application development, agentic workflows, infrastructure, and decentralized technologies.
-
-> Forge the future. Design with intent, build for reliability, and keep learning.
+> Design with intent. Build for reliability. Keep iterating.
 
 ---
 
-## 01 / The forge
+## 01 / Engineering
 
 | Domain | Focus |
 | :--- | :--- |
-| **Software** | Full-stack applications, APIs, developer tools |
-| **Systems** | System design, data architecture, infrastructure |
-| **Intelligence** | AI applications, autonomous agents, automation |
-| **Decentralization** | Blockchain applications, smart contracts, Web3 |
+| **Software Engineering** | Full-stack applications, backend services, APIs, developer tooling |
+| **Systems Architecture** | System design, data architecture, infrastructure, distributed systems |
+| **Artificial Intelligence** | AI applications, LLMs, agents, automation |
+| **Decentralized Systems** | Blockchain, smart contracts, on-chain applications |
 
 ## 02 / Toolchain
 
-`TypeScript` · `JavaScript` · `Python` · `Rust`
+**Languages** — `TypeScript` · `JavaScript` · `Python` · `Rust`
 
-`React` · `Next.js` · `Node.js` · `FastAPI`
+**Application** — `React` · `Next.js` · `Node.js` · `FastAPI`
 
-`Solana` · `NEAR` · `Web3`
+**Web3** — `Solana` · `NEAR` · `Web3`
 
 ## 03 / Selected work
 
@@ -41,7 +40,7 @@ Based in Vietnam. I build software, experiment with intelligent systems, and exp
 | [yipp](https://github.com/louisdevzz/yipp) | On-chain tipping assistant for social platforms |
 
 <details>
-<summary>More projects / archive</summary>
+<summary>Project archive / 08 more</summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -60,6 +59,6 @@ Based in Vietnam. I build software, experiment with intelligent systems, and exp
 
 ## 04 / Connect
 
-[GitHub](https://github.com/louisdevzz) · [LinkedIn](https://www.linkedin.com/in/vo-huu-nhan/) · [X / Twitter](https://twitter.com/ethncalrk)
+[GitHub](https://github.com/louisdevzz) · [LinkedIn](https://www.linkedin.com/in/vo-huu-nhan/) · [X](https://twitter.com/ethncalrk)
 
-<sub>THE FORGE / Ἥφαιστος — An original visual identity inspired by classical mythology, technical diagrams, and retro-futurist graphic design.</sub>
+<sub>THE FORGE — Ἥφαιστος / Inspired by Hephaestus, the Greek god of craftsmanship and invention.</sub>
