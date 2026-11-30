@@ -1,64 +1,59 @@
 <p align="center">
-  <img src="https://github.com/louisdevzz.png?size=512" width="26%" alt="Louis — profile portrait" />
-  <img src="./assets/forge.svg" width="70%" alt="LOUISDEVZZ — Forge the Future" />
+  <img src="./assets/meadow.svg" alt="Hey, I'm Louis. Build things. Stay curious. Software, systems and intelligence." width="100%" />
 </p>
 
-# Software. Systems. Intelligence.
+<p align="center">
+  <a href="https://www.linkedin.com/in/vo-huu-nhan/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://twitter.com/ethncalrk">X / Twitter</a> &nbsp;·&nbsp;
+  <a href="https://github.com/louisdevzz?tab=repositories">Repositories</a>
+</p>
 
-I'm Louis, a software engineer based in Vietnam. I build full-stack applications, design systems, and explore intelligent infrastructure. I care about clean architecture, developer experience, reliability, and open-source software.
+I'm a software engineer from Vietnam. I build full-stack applications and backend systems, and enjoy exploring the intersection of software, infrastructure, and AI.
 
-> Design with intent. Build for reliability. Keep iterating.
+I care about clean architecture, thoughtful developer experience, and making software reliable without making it unnecessarily complicated.
 
----
+## 🌱 Things I'm curious about
 
-## 01 / Engineering
+**Software engineering** — full-stack products, APIs, and developer tools.  
+**Systems & infrastructure** — architecture, data, and distributed systems.  
+**Intelligence** — LLMs, AI agents, and automation.  
+**Decentralized systems** — blockchain, smart contracts, and on-chain applications.
 
-| Domain | Focus |
+## My little toolbox
+
+| | Technologies |
 | :--- | :--- |
-| **Software Engineering** | Full-stack applications, backend services, APIs, developer tooling |
-| **Systems Architecture** | System design, data architecture, infrastructure, distributed systems |
-| **Artificial Intelligence** | AI applications, LLMs, agents, automation |
-| **Decentralized Systems** | Blockchain, smart contracts, on-chain applications |
+| Languages | `TypeScript` · `JavaScript` · `Python` · `Rust` |
+| Applications | `React` · `Next.js` · `Node.js` · `FastAPI` |
+| Web3 | `Solana` · `NEAR` · `Web3` |
 
-## 02 / Toolchain
+## Things I've made
 
-**Languages** — `TypeScript` · `JavaScript` · `Python` · `Rust`
+A few projects from my corner of the internet.
 
-**Application** — `React` · `Next.js` · `Node.js` · `FastAPI`
-
-**Web3** — `Solana` · `NEAR` · `Web3`
-
-## 03 / Selected work
-
-| Project | Description |
+| Project | What it does |
 | :--- | :--- |
-| [aletheia](https://github.com/louisdevzz/aletheia) | Truth-grounded AI research assistant |
-| [memoraize](https://github.com/louisdevzz/memoraize) | AI-powered flashcards, quizzes, and learning |
-| [quickai](https://github.com/louisdevzz/quickai) | Vietnamese text summarization with FastAPI and Next.js |
-| [synthos](https://github.com/louisdevzz/synthos) | AI-powered DeFi automation on Solana |
-| [growx](https://github.com/louisdevzz/growx) | Open funding and growth infrastructure on Ancient8 |
-| [yipp](https://github.com/louisdevzz/yipp) | On-chain tipping assistant for social platforms |
+| [**aletheia**](https://github.com/louisdevzz/aletheia) | Truth-grounded AI research assistant |
+| [**memoraize**](https://github.com/louisdevzz/memoraize) | AI-powered flashcards, quizzes, and learning |
+| [**quickai**](https://github.com/louisdevzz/quickai) | Vietnamese text summarization with FastAPI and Next.js |
+| [**synthos**](https://github.com/louisdevzz/synthos) | AI-powered DeFi automation on Solana |
+| [**growx**](https://github.com/louisdevzz/growx) | Open funding and growth infrastructure on Ancient8 |
+| [**yipp**](https://github.com/louisdevzz/yipp) | On-chain tipping assistant for social platforms |
 
 <details>
-<summary>Project archive / 08 more</summary>
+<summary>More experiments (8)</summary>
 
-| Project | Description |
-| :--- | :--- |
-| [reel](https://github.com/louisdevzz/reel) | Decentralized video and livestream platform |
-| [sloth-agent](https://github.com/louisdevzz/sloth-agent) | AI-assisted meme coin creation and DeFi automation |
-| [near-scan](https://github.com/louisdevzz/near-scan) | NEAR block explorer with contract verification |
-| [eco_on-pay](https://github.com/louisdevzz/eco_on-pay) | Crypto payments through Phantom wallet |
-| [ai-pgf](https://github.com/louisdevzz/ai-pgf) | Grants and funding AGI experiments |
-| [aptos-keyless](https://github.com/louisdevzz/aptos-keyless) | Google-based keyless login on Aptos |
-| [joygotchi](https://github.com/louisdevzz/joygotchi) | On-chain virtual pet game |
-| [pet-cat](https://github.com/louisdevzz/pet-cat) | On-chain cat raising game |
+- [reel](https://github.com/louisdevzz/reel) — decentralized video and livestream platform.
+- [sloth-agent](https://github.com/louisdevzz/sloth-agent) — AI-assisted meme coin creation and DeFi automation.
+- [near-scan](https://github.com/louisdevzz/near-scan) — NEAR block explorer with contract verification.
+- [eco_on-pay](https://github.com/louisdevzz/eco_on-pay) — crypto payments through Phantom wallet.
+- [ai-pgf](https://github.com/louisdevzz/ai-pgf) — grants and funding for AGI experiments.
+- [aptos-keyless](https://github.com/louisdevzz/aptos-keyless) — Google-based keyless login on Aptos.
+- [joygotchi](https://github.com/louisdevzz/joygotchi) — on-chain virtual pet game.
+- [pet-cat](https://github.com/louisdevzz/pet-cat) — on-chain cat raising game.
 
 </details>
 
 ---
 
-## 04 / Connect
-
-[GitHub](https://github.com/louisdevzz) · [LinkedIn](https://www.linkedin.com/in/vo-huu-nhan/) · [X](https://twitter.com/ethncalrk)
-
-<sub>THE FORGE — Ἥφαιστος / Inspired by Hephaestus, the Greek god of craftsmanship and invention.</sub>
+<p align="center"><i>Little things, big ideas. One step at a time.</i> 🌿</p>

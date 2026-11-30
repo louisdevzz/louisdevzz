@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 260" width="960" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">hey, i'm louis. — Build things. Stay curious.</title>
+  <desc id="desc">A deep green illustrated meadow with a paper plane, chalk-like marks and warm cream typography.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="260" rx="18"/></clipPath>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10291D"/><stop offset="1" stop-color="#225A30"/>
+    </linearGradient>
+    <g id="grass" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0Q-8 -17 -17 -23M0 0Q0 -19 6 -32M0 0Q10 -13 19 -17" stroke="currentColor" stroke-width="2.6"/>
+    </g>
+    <g id="spark" fill="none" stroke-linecap="round" stroke-width="2.5">
+      <path d="M0 -7V7M-7 0H7" stroke="currentColor"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="260" fill="url(#field)"/>
+    <path fill="#173E28" d="M0 260V226C110 242 168 211 264 224S410 251 496 206 600 113 716 114 877 73 960 56V260Z"/>
+    <path fill="#286B38" d="M513 260C578 200 638 163 712 169S857 124 960 121V260Z"/>
+    <path fill="#438C45" d="M648 260Q765 186 960 171V260Z"/>
+    <path fill="#91C65B" opacity=".55" d="M810 260Q890 219 960 218V260Z"/>
+    <path fill="#0C2419" d="M0 243Q70 233 154 260H0Z"/>
+    <path d="M884 0Q938 11 960 36V0Z" fill="#0C2419" opacity=".8"/>
+    <path d="M823 18Q888 13 921 31" stroke="#6AAB50" stroke-width="2" stroke-linecap="round" fill="none" opacity=".7"/>
+    <!-- Hand-drawn marks, inspired by the avatar's colorful outlines. -->
+    <path d="M653 91q-38 7 -37 23t50 9q36 -5 44 -29" fill="none" stroke="#6DBDDE" stroke-width="3" stroke-dasharray="6 9" stroke-linecap="round"/>
+    <g transform="translate(740 62) rotate(-12)">
+      <path d="M-34 -7L42 -16 4 27 -5 7Z" fill="#F8F0D5" stroke="#10291D" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M-5 7L42 -16 4 27Z" fill="#D9E6AA" stroke="#10291D" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M-5 7L-8 19 2 14" fill="#F5D65D" stroke="#10291D" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <path d="M817 84q10 -12 27 -14" stroke="#F5D65D" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M852 136q23 -15 39 -13" stroke="#ED889E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M565 223q13 -8 28 -8M881 207q12 -8 30 -7" stroke="#F5D65D" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M727 232q17 6 24 -7" stroke="#6DBDDE" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <g color="#79B962" opacity=".85">
+      <use xlink:href="#grass" transform="translate(588 256) scale(.9)"/>
+      <use xlink:href="#grass" transform="translate(659 211) scale(.7)"/>
+      <use xlink:href="#grass" transform="translate(690 250) scale(1.15)"/>
+      <use xlink:href="#grass" transform="translate(776 202) scale(.8)"/>
+      <use xlink:href="#grass" transform="translate(823 245) scale(1.1)"/>
+      <use xlink:href="#grass" transform="translate(925 171) scale(.8)"/>
+      <use xlink:href="#grass" transform="translate(951 252) scale(1.35)"/>
+    </g>
+    <g color="#0E3724" opacity=".9">
+      <use xlink:href="#grass" transform="translate(610 247) scale(.8)"/>
+      <use xlink:href="#grass" transform="translate(722 194) scale(.55)"/>
+      <use xlink:href="#grass" transform="translate(754 259) scale(1.1)"/>
+      <use xlink:href="#grass" transform="translate(860 232) scale(.9)"/>
+      <use xlink:href="#grass" transform="translate(903 256) scale(1.25)"/>
+    </g>
+    <g fill="#F8F0D5">
+      <circle cx="602" cy="171" r="3.5"/><circle cx="681" cy="143" r="3"/><circle cx="810" cy="184" r="4"/>
+      <circle cx="873" cy="108" r="2.5"/><circle cx="927" cy="199" r="3.5"/>
+    </g>
+    <g color="#F5D65D"><use xlink:href="#spark" transform="translate(881 44)"/><use xlink:href="#spark" transform="translate(660 52) scale(.6)"/></g>
+    <g color="#C5E6A4"><use xlink:href="#spark" transform="translate(936 88) scale(.7)"/><use xlink:href="#spark" transform="translate(789 129) scale(.55)"/></g>
+    <!-- Readable, generously spaced type, independent of GitHub's theme. -->
+    <text x="48" y="49" font-family="monospace" font-size="13" font-weight="600" letter-spacing="2.4" fill="#B4DB8B">LOUISDEVZZ / FIELD NOTES</text>
+    <text x="45" y="117" font-family="Trebuchet MS, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-2.4" fill="#F8F0D5">hey, i'm louis.</text>
+    <path d="M49 130q65 5 124 -1" fill="none" stroke="#F5D65D" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="49" y="166" font-family="Trebuchet MS, Arial, sans-serif" font-size="24" fill="#D9E6CF">Build things. Stay curious.</text>
+    <g transform="translate(50 209)">
+      <circle cx="3" cy="0" r="3" fill="#F5D65D"/>
+      <text x="15" y="4" fill="#C5DEC2" font-family="monospace" font-size="13" letter-spacing=".6">SOFTWARE</text>
+      <circle cx="113" cy="0" r="3" fill="#6DBDDE"/>
+      <text x="125" y="4" fill="#C5DEC2" font-family="monospace" font-size="13" letter-spacing=".6">SYSTEMS</text>
+      <circle cx="216" cy="0" r="3" fill="#ED889E"/>
+      <text x="228" y="4" fill="#C5DEC2" font-family="monospace" font-size="13" letter-spacing=".6">INTELLIGENCE</text>
+    </g>
+    <rect x=".75" y=".75" width="958.5" height="258.5" rx="17.25" fill="none" stroke="#AECF8B" stroke-opacity=".22" stroke-width="1.5"/>
+  </g>
+</svg>
