@@ -48,14 +48,14 @@ A collection of things I've built and experimented with.
 <details>
 <summary>🗂️ project archive / 8 more</summary>
 
-- [reel](https://github.com/louisdevzz/reel) — decentralized video and livestream platform.
-- [sloth-agent](https://github.com/louisdevzz/sloth-agent) — AI-assisted meme coin creation and DeFi automation.
-- [near-scan](https://github.com/louisdevzz/near-scan) — NEAR block explorer with contract verification.
-- [eco_on-pay](https://github.com/louisdevzz/eco_on-pay) — crypto payments through Phantom wallet.
-- [ai-pgf](https://github.com/louisdevzz/ai-pgf) — grants and funding for AGI experiments.
-- [aptos-keyless](https://github.com/louisdevzz/aptos-keyless) — Google-based keyless login on Aptos.
-- [joygotchi](https://github.com/louisdevzz/joygotchi) — on-chain virtual pet game.
-- [pet-cat](https://github.com/louisdevzz/pet-cat) — on-chain cat raising game.
+- 🎬 [reel](https://github.com/louisdevzz/reel) — decentralized video and livestream platform.
+- 🦥 [sloth-agent](https://github.com/louisdevzz/sloth-agent) — AI-assisted meme coin creation and DeFi automation.
+- 🔍 [near-scan](https://github.com/louisdevzz/near-scan) — NEAR block explorer with contract verification.
+- 💳 [eco_on-pay](https://github.com/louisdevzz/eco_on-pay) — crypto payments through Phantom wallet.
+- 💡 [ai-pgf](https://github.com/louisdevzz/ai-pgf) — grants and funding for AGI experiments.
+- 🔑 [aptos-keyless](https://github.com/louisdevzz/aptos-keyless) — Google-based keyless login on Aptos.
+- 🎮 [joygotchi](https://github.com/louisdevzz/joygotchi) — on-chain virtual pet game.
+- 🐈 [pet-cat](https://github.com/louisdevzz/pet-cat) — on-chain cat raising game.
 
 </details>
 
